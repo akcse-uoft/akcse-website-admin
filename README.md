@@ -43,3 +43,4 @@ npm run dev          # http://localhost:3000
 - [docs/architecture.md](docs/architecture.md)
 - [docs/article-data.md](docs/article-data.md)
 - [docs/deployment.md](docs/deployment.md)
+- [docs/api.md](docs/api.md)
